@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/springwq-kayzen-mcp-badge.png)](https://mseep.ai/app/springwq-kayzen-mcp)
+
 # Kayzen Analytics MCP Server
 
 A Model Context Protocol (MCP) server implementation for interacting with Kayzen Analytics API. This package enables AI models to access and analyze Kayzen advertising campaign data through a standardized interface.
