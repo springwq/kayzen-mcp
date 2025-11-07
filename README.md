@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server implementation for interacting with Kayzen Analytics API. This package enables AI models to access and analyze Kayzen advertising campaign data through a standardized interface.
 
+<a href="https://glama.ai/mcp/servers/@springwq/kayzen-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@springwq/kayzen-mcp/badge" alt="Kayzen Analytics Server MCP server" />
+</a>
+
 ## Features
 
 * **Automated Authentication**: Built-in token management with automatic refresh mechanism
